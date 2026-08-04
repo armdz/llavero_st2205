@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install *)",
+      "Bash(git clone *)",
+      "Bash(make)",
+      "Bash(diskutil list *)",
+      "Bash(system_profiler SPUSBDataType)",
+      "Bash(diskutil unmountDisk /dev/disk4)",
+      "Bash(ls -la /dev/disk4 /dev/rdisk4 2>&1)",
+      "Read(//dev/**)",
+      "Bash(sudo -n true)",
+      "Bash(csrutil status *)",
+      "Bash(log show *)",
+      "Bash(diskutil info *)",
+      "Bash(mkdir -p ~/Downloads/alpine-vm)",
+      "Read(//Users/lolo/Downloads/**)",
+      "Bash(curl -sL https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/aarch64/latest-releases.yaml)",
+      "Read(//Users/lolo/Downloads/alpine-vm/**)",
+      "Bash(curl -# -o alpine-standard-3.24.1-aarch64.iso https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/aarch64/alpine-standard-3.24.1-aarch64.iso)",
+      "Bash(shasum -a 256 -c -)",
+      "Bash(./phack)",
+      "Bash(sudo ./phack -m \"baks r ok\" /dev/rdisk4)",
+      "Bash(osascript -e 'do shell script \"./phack -m \\\\\"baks r ok\\\\\" /dev/rdisk4\" with administrator privileges')",
+      "Read(//Users/lolo/.vscode/extensions/anthropic.claude-code-2.1.221-darwin-arm64/resources/native-binary/**)",
+      "Bash(osascript -e 'do shell script \"cd /Users/lolo/Documents/Developer/llavero_st2205/st2205tool && ./phack -m \\\\\"baks r ok\\\\\" /dev/rdisk4\" with administrator privileges')",
+      "Bash(ls /Applications | grep -i -E \"utm|parallels|vmware|virtualbox|fusion\" 2>/dev/null; echo \"---brew casks---\"; brew list --cask 2>/dev/null | grep -i -E \"utm|parallels|vmware|virtualbox\")",
+      "Read(//Applications/**)",
+      "Bash(rm -rf /Users/lolo/Documents/Developer/llavero_st2205/st2205tool/.git && git status)",
+      "Bash(git add *)",
+      "Bash(grep -E \"\\\\.o$|vm/|settings\\\\.local|phack$|bgrep$|splice$|setpic/setpic$|\\\\.iso|\\\\.dylib|fwimage|memimage\")"
+    ],
+    "additionalDirectories": [
+      "/Users/lolo/Documents/Developer/llavero_st2205/st2205tool/.git"
+    ]
+  }
+}

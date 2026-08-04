@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Claude Code local/session-specific settings (not shared)
+.claude/settings.local.json
+
+# VM images used for the Linux passthrough attempt — too large for git,
+# re-downloadable from https://cdimage.debian.org
+vm/

@@ -1,0 +1,20 @@
+Crasm 1.11:                                                   page  1
+
+                         1      CPU 65c02
+                         2      OUTPUT HEX
+                         3      INCLUDE spec
+>>>>> 4 ERROR: Undefined label
+                         4      * = PATCH_AT+$4000
+                         5  
+                         6  ;This gets patched into the existing usb routine
+ s.
+>>>>> 7 ERROR: No org given
+                         7      jmp EMPTY_AT+$4000
+>>>>> 8 ERROR: No org given
+                         8      nop
+                         9  
+
+ERRORS:       3
+WARNINGS:     0
+
+No code generated...

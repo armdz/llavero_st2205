@@ -1,0 +1,11 @@
+*.a
+*.dylib
+*.o
+phack
+bgrep
+splice
+setpic/setpic
+fwimage.bin
+fwimage.bak
+fwimage.bak.old
+memimage.bak
