@@ -28,7 +28,9 @@
       "Read(//Applications/**)",
       "Bash(rm -rf /Users/lolo/Documents/Developer/llavero_st2205/st2205tool/.git && git status)",
       "Bash(git add *)",
-      "Bash(grep -E \"\\\\.o$|vm/|settings\\\\.local|phack$|bgrep$|splice$|setpic/setpic$|\\\\.iso|\\\\.dylib|fwimage|memimage\")"
+      "Bash(grep -E \"\\\\.o$|vm/|settings\\\\.local|phack$|bgrep$|splice$|setpic/setpic$|\\\\.iso|\\\\.dylib|fwimage|memimage\")",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
     ],
     "additionalDirectories": [
       "/Users/lolo/Documents/Developer/llavero_st2205/st2205tool/.git"
